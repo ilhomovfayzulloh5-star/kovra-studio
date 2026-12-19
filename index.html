@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kovra — Digital Product &amp; Web Engineering Studio</title>
+    <meta name="description" content="Kovra designs and engineers refined, high-converting websites and web applications for ambitious brands and founders.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Subtle top reading line -->
+    <div class="scroll-line" id="scrollLine" aria-hidden="true"></div>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <header class="header" id="siteHeader">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="Kovra Studio home">
+                <!-- Onion-skin motion mark inspired by NiazMorshed2007/reanimate -->
+                <span class="onion-mark" aria-hidden="true">
+                    <i></i><i></i><i></i>
+                </span>
+                <span class="brand-text">Kovra</span>
+                <span class="brand-sub">Studio</span>
+            </a>
+
+            <nav class="nav" id="mainNav" aria-label="Primary navigation">
+                <a href="#work">Work</a>
+                <a href="#capabilities">Capabilities</a>
+                <a href="#process">Process</a>
+                <a href="#pricing">Investment</a>
+                <a href="#telegram">Contact</a>
+            </nav>
+
+            <div class="header-cta">
+                <span class="avail-badge">
+                    <span class="avail-dot"></span>
+                    Open for Q1
+                </span>
+                <a href="#telegram" class="btn btn-dark btn-sm">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    Message on Telegram
+                </a>
+                <button class="burger" id="burgerBtn" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- ===================== HERO ===================== -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-kicker reveal">
+                    <span class="mono">00 — INDEPENDENT WEB STUDIO</span>
+                    <span class="kicker-rule" aria-hidden="true"></span>
+                    <span class="mono muted">DESIGN · ENGINEERING · MOTION</span>
+                </div>
+
+                <h1 class="hero-title reveal reveal-d1">
+                    We craft flagship websites<br>
+                    that feel <em>effortless</em> and drive revenue.
+                </h1>
+
+                <div class="hero-bottom reveal reveal-d2">
+                    <p class="hero-lede">
+                        Kovra partners with founders, brands, and modern businesses to design and engineer bespoke, lightning-fast websites—built with precision craft, not generic templates.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#telegram" class="btn btn-dark btn-lg">
+                            Start a conversation
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                        <a href="#work" class="btn btn-outline btn-lg">Selected work</a>
+                    </div>
+                </div>
+
+                <!-- Interactive Draggable Toolbar Stage (inspired by reanimate's vercel-previews) -->
+                <div class="stage-card reveal reveal-d3" id="toolbarStage">
+                    <div class="stage-top">
+                        <span class="mono stage-label">INTERACTIVE STUDIO PREVIEW</span>
+                        <span class="mono stage-hint">Hover an icon or drag the toolbar</span>
+                    </div>
+
+                    <div class="toolbar-arena" id="toolbarArena">
+                        <!-- Floating tilted discipline tags -->
+                        <div class="float-tag t1" data-tag="design"><span>UI / UX Design</span></div>
+                        <div class="float-tag t2" data-tag="frontend"><span>Frontend Craft</span></div>
+                        <div class="float-tag t3" data-tag="commerce"><span>E-Commerce</span></div>
+                        <div class="float-tag t4" data-tag="motion"><span>Motion Systems</span></div>
+                        <div class="float-tag t5" data-tag="seo"><span>Technical SEO</span></div>
+                        <div class="float-tag t6" data-tag="speed"><span>Core Web Vitals</span></div>
+                        <div class="float-tag t7" data-tag="launch"><span>Custom Launch</span></div>
+
+                        <!-- Draggable dark command toolbar -->
+                        <div class="studio-toolbar" id="studioToolbar" role="toolbar" aria-label="Studio disciplines">
+                            <button class="tb-btn" data-tag="design" data-color="#6366f1" title="UI / UX Design" aria-label="UI / UX Design">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+                            </button>
+                            <button class="tb-btn" data-tag="frontend" data-color="#0ea5e9" title="Frontend Craft" aria-label="Frontend Craft">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                            </button>
+                            <button class="tb-btn" data-tag="commerce" data-color="#f97316" title="E-Commerce" aria-label="E-Commerce">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                            </button>
+                            <button class="tb-btn" data-tag="motion" data-color="#a855f7" title="Motion Systems" aria-label="Motion Systems">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                            </button>
+                            <button class="tb-btn" data-tag="seo" data-color="#10b981" title="Technical SEO" aria-label="Technical SEO">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            </button>
+                            <button class="tb-btn" data-tag="speed" data-color="#eab308" title="Core Web Vitals" aria-label="Core Web Vitals">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                            </button>
+                            <span class="tb-sep" aria-hidden="true"></span>
+                            <button class="tb-btn" data-tag="launch" data-color="#111111" title="Custom Launch" aria-label="Custom Launch">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="stage-metrics">
+                        <div><strong>99 / 100</strong><span>Lighthouse performance</span></div>
+                        <div><strong>0.8s</strong><span>Median first paint</span></div>
+                        <div><strong>+164%</strong><span>Avg. client inquiry lift</span></div>
+                        <div><strong>100%</strong><span>Custom-built code</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SELECTED WORK ===================== -->
+        <section class="section" id="work">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num mono">01</span>
+                    <h2>Selected Work</h2>
+                    <span class="head-rule" aria-hidden="true"></span>
+                    <div class="filter-pills" role="tablist" aria-label="Filter case studies">
+                        <button class="fp active" data-filter="all">All</button>
+                        <button class="fp" data-filter="brand">Brand</button>
+                        <button class="fp" data-filter="commerce">Commerce</button>
+                        <button class="fp" data-filter="product">Web App</button>
+                    </div>
+                </div>
+
+                <div class="work-grid">
+                    <!-- Case Study 1 -->
+                    <article class="work-card reveal" data-cat="brand" data-id="apex">
+                        <div class="work-frame frame-slate">
+                            <div class="wf-meta"><span class="mono">2026</span><span class="mono">Brand &amp; Showroom</span></div>
+                            <div class="wf-ui">
+                                <div class="wf-nav"><span></span><span></span><span></span></div>
+                                <div class="wf-title">Precision<br><em>in motion.</em></div>
+                                <div class="wf-row">
+                                    <span class="wf-chip solid">Explore Models</span>
+                                    <span class="wf-chip">Book Drive</span>
+                                </div>
+                                <div class="wf-kpis">
+                                    <div><strong>+210%</strong><small>Bookings</small></div>
+                                    <div><strong>0.8s</strong><small>Load</small></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-title-row">
+                                <h3>Apex Automotive</h3>
+                                <span class="work-arrow" aria-hidden="true">↗</span>
+                            </div>
+                            <p>Editorial digital showroom featuring instant model filtering, crisp specification sheets, and direct test-drive scheduling.</p>
+                            <div class="work-tags"><span>UI Direction</span><span>Motion</span><span>Booking Flow</span></div>
+                        </div>
+                    </article>
+
+                    <!-- Case Study 2 -->
+                    <article class="work-card reveal reveal-d1" data-cat="commerce" data-id="atelier">
+                        <div class="work-frame frame-sand">
+                            <div class="wf-meta"><span class="mono">2026</span><span class="mono">E-Commerce</span></div>
+                            <div class="wf-ui">
+                                <div class="wf-nav"><span></span><span></span><span></span></div>
+                                <div class="wf-shop">
+                                    <div class="wf-item a"></div>
+                                    <div class="wf-item b"></div>
+                                </div>
+                                <div class="wf-kpis">
+                                    <div><strong>+72%</strong><small>Checkout CVR</small></div>
+                                    <div><strong>14s</strong><small>Order Time</small></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-title-row">
+                                <h3>Nordik Home Goods</h3>
+                                <span class="work-arrow" aria-hidden="true">↗</span>
+                            </div>
+                            <p>Minimalist storefront redesigned around tactile product photography, mobile thumb-reach navigation, and frictionless checkout.</p>
+                            <div class="work-tags"><span>Storefront</span><span>Cart UX</span><span>Speed</span></div>
+                        </div>
+                    </article>
+
+                    <!-- Case Study 3 -->
+                    <article class="work-card reveal" data-cat="product" data-id="shajara">
+                        <div class="work-frame frame-mint">
+                            <div class="wf-meta"><span class="mono">2025</span><span class="mono">Web Application</span></div>
+                            <div class="wf-ui">
+                                <div class="wf-nav"><span></span><span></span><span></span></div>
+                                <div class="wf-nodes">
+                                    <span class="nd top"></span>
+                                    <div class="nd-row"><span class="nd"></span><span class="nd on"></span><span class="nd"></span></div>
+                                </div>
+                                <div class="wf-kpis">
+                                    <div><strong>1,200+</strong><small>Profiles</small></div>
+                                    <div><strong>100</strong><small>SEO Score</small></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-title-row">
+                                <h3>Shajara Platform</h3>
+                                <span class="work-arrow" aria-hidden="true">↗</span>
+                            </div>
+                            <p>Interactive archival platform for visualizing multi-generation family records with instant search and responsive relationship cards.</p>
+                            <div class="work-tags"><span>Web App</span><span>Search Engine</span><span>Clean UI</span></div>
+                        </div>
+                    </article>
+
+                    <!-- Case Study 4 -->
+                    <article class="work-card reveal reveal-d1" data-cat="brand" data-id="velvet">
+                        <div class="work-frame frame-indigo">
+                            <div class="wf-meta"><span class="mono">2025</span><span class="mono">Product Launch</span></div>
+                            <div class="wf-ui">
+                                <div class="wf-nav"><span></span><span></span><span></span></div>
+                                <div class="wf-bars" aria-hidden="true">
+                                    <span style="height: 32%"></span>
+                                    <span style="height: 58%"></span>
+                                    <span style="height: 92%"></span>
+                                    <span style="height: 66%"></span>
+                                    <span style="height: 84%"></span>
+                                    <span style="height: 48%"></span>
+                                </div>
+                                <div class="wf-kpis">
+                                    <div><strong>3.1×</strong><small>Inquiries</small></div>
+                                    <div><strong>0.9s</strong><small>LCP</small></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-title-row">
+                                <h3>Meridian FinTech</h3>
+                                <span class="work-arrow" aria-hidden="true">↗</span>
+                            </div>
+                            <p>High-trust launch site pairing disciplined typography, live metric storytelling, and clear enterprise demo conversion paths.</p>
+                            <div class="work-tags"><span>Brand Site</span><span>Copy System</span><span>Analytics</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CAPABILITIES (with live reanimate-inspired widgets) ===================== -->
+        <section class="section section-tint" id="capabilities">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num mono">02</span>
+                    <h2>Capabilities &amp; Craft</h2>
+                    <span class="head-rule" aria-hidden="true"></span>
+                </div>
+
+                <div class="cap-grid">
+                    <!-- Live Spring Speedometer (inspired by reanimate's turborepo-gauge) -->
+                    <article class="cap-card cap-featured reveal" id="gaugeCard">
+                        <div class="cap-head">
+                            <span class="mono cap-tag">PERFORMANCE ENGINEERING</span>
+                            <span class="mono cap-hint">Hover to rev</span>
+                        </div>
+                        <div class="gauge-wrap">
+                            <svg class="gauge-svg" viewBox="0 0 240 140" aria-label="Performance speedometer gauge">
+                                <defs>
+                                    <linearGradient id="gaugeArc" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#e5e5e5"/>
+                                        <stop offset="55%" stop-color="#6366f1"/>
+                                        <stop offset="100%" stop-color="#111111"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Track -->
+                                <path d="M 28 122 A 92 92 0 0 1 212 122" fill="none" stroke="#ececea" stroke-width="10" stroke-linecap="round"/>
+                                <!-- Active arc -->
+                                <path d="M 28 122 A 92 92 0 0 1 212 122" fill="none" stroke="url(#gaugeArc)" stroke-width="10" stroke-linecap="round" stroke-dasharray="289" stroke-dashoffset="42"/>
+                                <!-- Tick marks -->
+                                <g stroke="#cfcfcc" stroke-width="1.5" stroke-linecap="round">
+                                    <line x1="36" y1="90" x2="46" y2="94"/>
+                                    <line x1="65" y1="53" x2="73" y2="61"/>
+                                    <line x1="120" y1="30" x2="120" y2="41"/>
+                                    <line x1="175" y1="53" x2="167" y2="61"/>
+                                    <line x1="204" y1="90" x2="194" y2="94"/>
+                                </g>
+                                <!-- Spring-animated needle -->
+                                <g id="gaugeNeedle" transform="rotate(52 120 122)">
+                                    <line x1="120" y1="122" x2="120" y2="42" stroke="#111111" stroke-width="3" stroke-linecap="round"/>
+                                    <circle cx="120" cy="122" r="7" fill="#111111"/>
+                                    <circle cx="120" cy="122" r="3" fill="#ffffff"/>
+                                </g>
+                            </svg>
+                            <div class="gauge-readout">
+                                <strong id="gaugeValue">96</strong>
+                                <span class="mono">LIGHTHOUSE SCORE</span>
+                            </div>
+                        </div>
+                        <h3>Engineered for instant load speeds.</h3>
+                        <p>Every asset, font, and animation is tuned for silky 60fps interaction and sub-second first paint across mobile and desktop.</p>
+                    </article>
+
+                    <!-- Live Workflow Run Card (inspired by reanimate's vercel-workflow) -->
+                    <article class="cap-card reveal reveal-d1" id="workflowCard">
+                        <div class="cap-head">
+                            <span class="mono cap-tag">BUILD PIPELINE</span>
+                            <span class="mono wf-status" id="wfStatus">Ready</span>
+                        </div>
+                        <div class="wf-list">
+                            <div class="wf-step" data-dur="0.6">
+                                <div class="wf-label"><span>01 Discovery &amp; Brief</span><span class="mono wf-ms">180ms</span></div>
+                                <div class="wf-bar"><i style="--w: 100%"></i></div>
+                            </div>
+                            <div class="wf-step" data-dur="0.7">
+                                <div class="wf-label"><span>02 Wireframes &amp; UI</span><span class="mono wf-ms">240ms</span></div>
+                                <div class="wf-bar"><i style="--w: 100%"></i></div>
+                            </div>
+                            <div class="wf-step" data-dur="0.8">
+                                <div class="wf-label"><span>03 Clean Code Build</span><span class="mono wf-ms">310ms</span></div>
+                                <div class="wf-bar"><i style="--w: 100%"></i></div>
+                            </div>
+                            <div class="wf-step" data-dur="0.5">
+                                <div class="wf-label"><span>04 Motion &amp; Polish</span><span class="mono wf-ms">195ms</span></div>
+                                <div class="wf-bar"><i style="--w: 100%"></i></div>
+                            </div>
+                            <div class="wf-step" data-dur="0.45">
+                                <div class="wf-label"><span>05 Launch &amp; QA</span><span class="mono wf-ms">120ms</span></div>
+                                <div class="wf-bar"><i style="--w: 100%"></i></div>
+                            </div>
+                        </div>
+                        <h3>Transparent, milestone-based delivery.</h3>
+                        <p>No black-box timelines. Track every phase from initial concept through live domain deployment.</p>
+                    </article>
+
+                    <!-- Service rows -->
+                    <article class="cap-card cap-wide reveal">
+                        <table class="spec-table">
+                            <tbody>
+                                <tr>
+                                    <th>Brand &amp; Marketing Sites</th>
+                                    <td>Editorial landing pages and multi-page business sites designed to look authoritative and convert inquiries.</td>
+                                    <td class="mono num">1–2 wks</td>
+                                </tr>
+                                <tr>
+                                    <th>E-Commerce Storefronts</th>
+                                    <td>Fast, mobile-first online stores with intuitive product discovery, cart flows, and payment integration.</td>
+                                    <td class="mono num">2–4 wks</td>
+                                </tr>
+                                <tr>
+                                    <th>Custom Web Applications</th>
+                                    <td>Client portals, dashboards, booking tools, and Telegram-integrated systems engineered for reliability.</td>
+                                    <td class="mono num">3–5 wks</td>
+                                </tr>
+                                <tr>
+                                    <th>Redesigns &amp; Speed Audits</th>
+                                    <td>Elevate an outdated site with sharper typography, refined spacing, SEO cleanup, and dramatic speed gains.</td>
+                                    <td class="mono num">5–10 days</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== PROCESS ===================== -->
+        <section class="section" id="process">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num mono">03</span>
+                    <h2>How We Work</h2>
+                    <span class="head-rule" aria-hidden="true"></span>
+                </div>
+
+                <ol class="process-rows reveal">
+                    <li>
+                        <span class="mono p-num">01</span>
+                        <h3>Brief on Telegram</h3>
+                        <p>Tell me what kind of website you need, your goals, and any references you admire. I respond quickly with clear recommendations and a fixed quote.</p>
+                        <span class="mono p-time">Day 1</span>
+                    </li>
+                    <li>
+                        <span class="mono p-num">02</span>
+                        <h3>Direction &amp; Design</h3>
+                        <p>We align on typography, layout hierarchy, and visual mood. You preview the design direction before full production begins.</p>
+                        <span class="mono p-time">Days 2–5</span>
+                    </li>
+                    <li>
+                        <span class="mono p-num">03</span>
+                        <h3>Engineering &amp; Motion</h3>
+                        <p>Hand-coded responsive layout, thoughtful micro-interactions, SEO structure, and rigorous speed optimization across every screen size.</p>
+                        <span class="mono p-time">Week 2</span>
+                    </li>
+                    <li>
+                        <span class="mono p-num">04</span>
+                        <h3>Launch &amp; Ongoing Care</h3>
+                        <p>Domain connection, SSL, analytics, final QA, and post-launch support so your new website runs flawlessly from day one.</p>
+                        <span class="mono p-time">Launch</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ===================== PRICING ===================== -->
+        <section class="section section-tint" id="pricing">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num mono">04</span>
+                    <h2>Investment</h2>
+                    <span class="head-rule" aria-hidden="true"></span>
+                </div>
+
+                <p class="section-intro reveal">Every build receives senior-level design direction, clean custom code, and direct 1-on-1 collaboration.</p>
+
+                <div class="pricing-grid">
+                    <article class="tier reveal">
+                        <div class="tier-head">
+                            <span class="mono tier-label">STARTER</span>
+                            <h3>Launch Page</h3>
+                            <p>A sharp, high-converting single-page site for founders, services, or product launches.</p>
+                        </div>
+                        <div class="tier-price"><strong>$150</strong><span>starting</span></div>
+                        <ul>
+                            <li>Custom editorial design</li>
+                            <li>Responsive across all devices</li>
+                            <li>Smooth scroll &amp; hover motion</li>
+                            <li>Direct Telegram / form lead flow</li>
+                            <li>SEO &amp; speed optimization</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block pick-tier" data-project="Landing Page ($150+)">Discuss on Telegram</button>
+                    </article>
+
+                    <article class="tier tier-featured reveal reveal-d1">
+                        <div class="tier-badge mono">RECOMMENDED</div>
+                        <div class="tier-head">
+                            <span class="mono tier-label">SIGNATURE</span>
+                            <h3>Business Flagship</h3>
+                            <p>A complete multi-page website crafted to look like a premium studio build.</p>
+                        </div>
+                        <div class="tier-price"><strong>$350</strong><span>starting</span></div>
+                        <ul>
+                            <li>Up to 6 bespoke pages</li>
+                            <li>Interactive showcase components</li>
+                            <li>Case studies, process &amp; FAQ</li>
+                            <li>Full Core Web Vitals tuning</li>
+                            <li>30 days post-launch support</li>
+                        </ul>
+                        <button class="btn btn-dark btn-block pick-tier" data-project="Business Flagship Website ($350+)">Start Flagship Project</button>
+                    </article>
+
+                    <article class="tier reveal reveal-d2">
+                        <div class="tier-head">
+                            <span class="mono tier-label">CUSTOM</span>
+                            <h3>Store or Web App</h3>
+                            <p>Tailored e-commerce experiences, booking platforms, or custom web software.</p>
+                        </div>
+                        <div class="tier-price"><strong>$700</strong><span>starting</span></div>
+                        <ul>
+                            <li>Custom UI architecture</li>
+                            <li>Payments, dashboards, or APIs</li>
+                            <li>Telegram bot &amp; automation hooks</li>
+                            <li>Security &amp; performance QA</li>
+                            <li>Priority launch support</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block pick-tier" data-project="Custom Store / Web App ($700+)">Request Custom Scope</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== DEDICATED TELEGRAM CONTACT SECTION ===================== -->
+        <section class="section" id="telegram">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num mono">05</span>
+                    <h2>Direct on Telegram</h2>
+                    <span class="head-rule" aria-hidden="true"></span>
+                </div>
+
+                <div class="telegram-card reveal">
+                    <div class="tg-left">
+                        <div class="tg-pill">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                            <span>Telegram Direct</span>
+                        </div>
+
+                        <h2 class="tg-title">Let’s build your next <em>signature</em> website.</h2>
+                        <p class="tg-desc">
+                            Skip slow email chains. Message me directly on Telegram to share what kind of website you need, your timeline, and your goals—I personally reply to every inquiry.
+                        </p>
+
+                        <div class="tg-handle-row">
+                            <a id="tgDirectLink" href="https://t.me/fayzulloh_ilhomov" target="_blank" rel="noopener noreferrer" class="tg-handle-box">
+                                <span class="mono" id="tgHandleText">@fayzulloh_ilhomov</span>
+                                <span class="tg-open">Open Telegram ↗</span>
+                            </a>
+                            <button type="button" class="btn btn-outline btn-sm" id="copyTgBtn">Copy @handle</button>
+                        </div>
+
+                        <div class="tg-meta">
+                            <span><i class="avail-dot"></i> Active daily after 14:00–15:00</span>
+                            <span>• Direct 1-on-1 response</span>
+                        </div>
+                    </div>
+
+                    <!-- Quick Interactive Telegram Brief Builder -->
+                    <div class="tg-composer">
+                        <div class="composer-head">
+                            <span class="mono">QUICK PROJECT BRIEF</span>
+                            <span class="mono muted">Opens in Telegram</span>
+                        </div>
+
+                        <div class="composer-group">
+                            <span class="field-label">What do you need built?</span>
+                            <div class="type-chips" id="typeChips">
+                                <button type="button" class="tc active" data-type="Business Website">Business Site</button>
+                                <button type="button" class="tc" data-type="Landing Page">Landing Page</button>
+                                <button type="button" class="tc" data-type="E-Commerce Store">Online Store</button>
+                                <button type="button" class="tc" data-type="Web Application">Web App</button>
+                                <button type="button" class="tc" data-type="Website Redesign">Redesign</button>
+                            </div>
+                        </div>
+
+                        <label class="composer-field">
+                            <span class="field-label">Your name</span>
+                            <input type="text" id="tgName" placeholder="e.g. Alex">
+                        </label>
+
+                        <label class="composer-field">
+                            <span class="field-label">Tell me about your website</span>
+                            <textarea id="tgBrief" rows="3" placeholder="What does your business do, and what should the website accomplish?"></textarea>
+                        </label>
+
+                        <div class="tg-preview-wrap">
+                            <span class="mono preview-label">Message preview</span>
+                            <p class="tg-preview" id="tgPreview"></p>
+                        </div>
+
+                        <div class="composer-actions">
+                            <a id="tgSendBtn" href="https://t.me/fayzulloh_ilhomov" target="_blank" rel="noopener noreferrer" class="btn btn-tg btn-lg btn-block">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                                Send Message on Telegram
+                            </a>
+                            <button type="button" class="btn btn-outline btn-sm" id="copyBriefBtn">Copy message text</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== FAQ ===================== -->
+        <section class="section section-tint" id="faq">
+            <div class="container faq-grid">
+                <div class="reveal">
+                    <span class="mono section-num-inline">06 — FAQ</span>
+                    <h2 class="faq-title">Questions, answered cleanly.</h2>
+                    <p class="faq-desc">Anything else on your mind? Send a quick note on Telegram and I’ll reply directly.</p>
+                </div>
+
+                <div class="faq-list reveal reveal-d1">
+                    <div class="faq-item">
+                        <button class="faq-q" aria-expanded="false"><span>How do we get started?</span><i aria-hidden="true">+</i></button>
+                        <div class="faq-a"><p>Message me on Telegram using the section above with a short description of your business and website goals. I review and reply to messages daily starting around 14:00–15:00 with a clear scope, timeline, and fixed quote.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q" aria-expanded="false"><span>How long does a typical project take?</span><i aria-hidden="true">+</i></button>
+                        <div class="faq-a"><p>Launch pages typically ship in 5–7 days. Full business flagship websites take 2–3 weeks, while custom e-commerce stores and web apps take 3–5 weeks.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q" aria-expanded="false"><span>Will the website be fast and mobile-friendly?</span><i aria-hidden="true">+</i></button>
+                        <div class="faq-a"><p>Yes. Every layout is engineered mobile-first, tested across real viewport sizes, and optimized for Core Web Vitals and crisp retina typography.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q" aria-expanded="false"><span>Can you upgrade or redesign my current site?</span><i aria-hidden="true">+</i></button>
+                        <div class="faq-a"><p>Yes—redesigns are one of our most popular engagements. We elevate your visual identity, improve message clarity, and make the site noticeably faster.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <a href="#top" class="brand">
+                    <span class="onion-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="brand-text">Kovra</span>
+                </a>
+                <p>Independent web design &amp; engineering studio. Clean architecture, thoughtful motion, measurable results.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#work">Work</a>
+                <a href="#capabilities">Capabilities</a>
+                <a href="#process">Process</a>
+                <a href="#pricing">Investment</a>
+                <a href="#telegram">Telegram</a>
+            </div>
+
+            <div class="footer-copy mono">© <span id="year">2026</span> Kovra Studio</div>
+        </div>
+    </footer>
+
+    <!-- ===================== CASE STUDY MODAL ===================== -->
+    <div class="modal" id="caseModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="csTitle">
+        <div class="modal-box">
+            <button class="modal-x" id="csClose" aria-label="Close case study">×</button>
+            <span class="mono modal-kicker" id="csTag">Case Study</span>
+            <h3 id="csTitle">Project</h3>
+            <p class="modal-desc" id="csSummary"></p>
+            <div class="modal-cols">
+                <div>
+                    <h4 class="mono">Challenge</h4>
+                    <p id="csProblem"></p>
+                </div>
+                <div>
+                    <h4 class="mono">Solution</h4>
+                    <p id="csSolution"></p>
+                </div>
+            </div>
+            <div class="modal-stats" id="csStats"></div>
+            <div class="modal-foot">
+                <div class="work-tags" id="csStack"></div>
+                <a href="#telegram" class="btn btn-dark btn-sm" id="csCta">Build something similar</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
